@@ -100,3 +100,21 @@ The site uses a clean, professional aesthetic consistent with a tech portfolio. 
 This project is © 2026 Soo Ji Dano. All rights reserved.
 The code is open-sourced under the [MIT License](LICENSE) – feel free to use it as a reference for your own portfolio.
 *Note: Privacy Policy and Terms of Service pages are placeholders and should be customized if you collect user data.*
+
+---
+
+## Open-Source Contributions
+
+### Bitcoin Improvement Proposals (BIPs) — Technical Review Contributor
+
+Contributed technical review and specification-level feedback to **[BIP 445: FROST Signing Protocol for BIP340 Signatures](https://github.com/bitcoin/bips/pull/2070)** in the Bitcoin BIPs repository.
+
+- Reviewed the specification's representation of optional message bytes, emphasizing the distinction between an absent message and a present-but-empty message.
+- Raised considerations around nonce handling and cryptographic domain separation.
+- Examined adaptive-security parameter constraints and the distinction between key-generation participants and signing-session signers.
+- Provided feedback on signing-context validation, security-model clarity, and interoperability boundaries with related BIPs.
+
+**Contribution record:** Submitted a formal review (COMMENTED) on January 19, 2026. The pull request was subsequently merged on December 7, 2026.
+
+> This is a specification-review contribution. A merged BIP pull request does not, by itself, mean the proposal has been activated or adopted as a Bitcoin consensus rule.
+
