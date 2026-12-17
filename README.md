@@ -118,3 +118,43 @@ Contributed technical review and specification-level feedback to **[BIP 445: FRO
 
 > This is a specification-review contribution. A merged BIP pull request does not, by itself, mean the proposal has been activated or adopted as a Bitcoin consensus rule.
 
+### Bitcoin Improvement Proposals (BIPs) — BIP-158 Review
+
+Reviewed the upstream **[BIP-158 test-vector generator reliability PR #2421](https://github.com/bitcoin/bips/pull/2421)** through the corresponding [Peper-Cruz/bips mirror PR #1](https://github.com/Peper-Cruz/bips/pull/1).
+
+- Identified a permissions regression for first-time output generation: a staged file created with `CreateTemp` could retain restrictive `0600` permissions after being renamed into place.
+- Reviewed the failure-atomicity behavior, temporary-file staging, rename flow, and regression tests.
+- The upstream author subsequently reported moving staging into a private temporary directory, using `os.Create` so new files respect the caller's umask, preserving existing-file permissions, and adding a regression test for first-time generation.
+- Review activity was submitted as `COMMENTED` on December 15, 2026.
+
+**Current upstream status:** PR #2421 remains open and unmerged in the latest checked record. The review was submitted on the fork mirror; it should not be represented as an upstream approval or merged contribution.
+
+### Microsoft AIOpsLab — Open-Source Contributions
+
+Contributed implementation, code-review, infrastructure-documentation, and research-governance work to **[Microsoft AIOpsLab](https://github.com/microsoft/AIOpsLab)**.
+
+#### Merged implementation
+
+- **[PR #9 — Update c-ares download URL](https://github.com/microsoft/AIOpsLab/pull/9):** Replaced a failing c-ares archive URL with the official GitHub release URL in the Social Network Dockerfile. **Merged January 23, 2025.**
+- Merge commit: [`971daac7fd33431ad6c30e2ec3b05066441cc398`](https://github.com/microsoft/AIOpsLab/commit/971daac7fd33431ad6c30e2ec3b05066441cc398).
+
+#### Code reviews
+
+- **[PR #84](https://github.com/microsoft/AIOpsLab/pull/84):** Submitted an approved review of response-parser validation, single-code-block enforcement, AST-based argument parsing, and shell-command quoting. **Approved January 10, 2026.**
+- **[PR #69](https://github.com/microsoft/AIOpsLab/pull/69):** Submitted an approved review of Docker client initialization, connectivity checks, and Docker-context fallback behavior. **Approved January 10, 2026.**
+
+#### Infrastructure and deployment proposals
+
+- **[PR #132 — Basic Infrastructure Requirements](https://github.com/microsoft/AIOpsLab/pull/132):** Submitted a reproducible Kubernetes cluster setup proposal covering kind/k3s, node requirements, namespace isolation, logging, and cleanup.
+- **[PR #133 — Hotel Reservation App Deployment](https://github.com/microsoft/AIOpsLab/pull/133):** Submitted a deployment checkpoint proposal covering declarative manifests, idempotency, rollout verification, readiness checks, metadata capture, and failure handling.
+
+**Status note:** PRs #132 and #133 were closed without being merged. They are recorded here as submitted proposals, not accepted or integrated project deliverables.
+
+#### Research, CI, and engineering governance
+
+- **[Issue #19 — Add a CI Pipeline](https://github.com/microsoft/AIOpsLab/issues/19):** Participated in the discussion with a lightweight sanity-check proposal and a checkpoint-oriented CI mapping. Described the participation as a shadow-contributor effort for Kubernetes v1.35; this is not a claim of formal Kubernetes release-team membership.
+- **[Issue #109 — Mitigation evaluation](https://github.com/microsoft/AIOpsLab/issues/109):** Contributed an assessment of a proposal to provide localization context to mitigation agents, emphasizing task isolation and preserving evaluation validity.
+- **[Issue #130 — AI Safe Engineering Research](https://github.com/microsoft/AIOpsLab/issues/130):** Authored a reference-compliance policy requiring authoritative citations, version/commit provenance, maintainer attribution, branch/integration status, and explicit normative versus informative scope.
+- **[Issue #131 — Sanity Check Integration Map](https://github.com/microsoft/AIOpsLab/issues/131):** Authored a CI-to-sanity-check mapping covering checkpoints, compliance metrics, failure handling, audit documentation, and ownership.
+
+**Attribution and status:** The entries above distinguish merged implementation and approved reviews from closed, unmerged proposals and issue-level research contributions. No claim is made that the unmerged proposals were adopted by Microsoft AIOpsLab.
