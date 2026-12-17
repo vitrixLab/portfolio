@@ -330,13 +330,3 @@ Contributed implementation, code-review, infrastructure-documentation, and resea
 - **[Issue #131 — Sanity Check Integration Map](https://github.com/microsoft/AIOpsLab/issues/131):** Authored a CI-to-sanity-check mapping covering checkpoints, compliance metrics, failure handling, audit documentation, and ownership.
 
 **Attribution and status:** The entries above distinguish merged implementation and approved reviews from closed, unmerged proposals and issue-level research contributions. No claim is made that the unmerged proposals were adopted by Microsoft AIOpsLab.
-
-### Kubernetes — Release Engineering Shadow Contribution
-
-Participated in a **Kubernetes v1.35 release-process shadowing effort**, building familiarity with release engineering practices and the coordination of CI validation and release checkpoints.
-
-- Connected the work to the **[AIOpsLab CI pipeline discussion (#19)](https://github.com/microsoft/AIOpsLab/issues/19)**, where I contributed a lightweight sanity-check proposal and checkpoint-oriented CI mapping.
-- Focus areas included understanding how CI signals, validation checkpoints, and failure handling support reliable infrastructure and release workflows.
-
-**Scope clarification:** This describes a shadowing/learning contribution and related AIOpsLab discussion. It is **not** a claim of formal Kubernetes Release Team membership, an official Kubernetes v1.35 role, or a merged contribution to the Kubernetes source repository.
-
