@@ -80,6 +80,15 @@ Both proposals were closed without being merged; they are listed as proposals, n
 
 ### Bitcoin Improvement Proposals (BIPs)
 
+**BIP-360 — tree hashing and script-validation clarification**
+
+- [Upstream PR #2413](https://github.com/bitcoin/bips/pull/2413) — merged December 18, 2026.
+- [My review comment](https://github.com/bitcoin/bips/pull/2413#discussion_r4956140191): identified that the blanket statement that other version 2 witness programs remain anyone-can-spend needed qualification. A false-valued witness program is still subject to BIP 141's failure rule; describing it as unconditionally anyone-can-spend could mislead implementers about consensus-invalid outputs.
+- The upstream revision adopted clarifying language that leaves other version 2 witness programs subject to existing BIP 141 rules, without adding P2MR spending conditions to them.
+- [Fork mirror PR #7](https://github.com/Peper-Cruz/bips/pull/7): tracks the upstream change in Peper-Cruz/bips; open and not merged into the upstream repository.
+
+**Attribution:** PR #2413 was authored by another contributor. My contribution was the documented technical review finding on the upstream PR and its corresponding downstream mirror work; I do not claim authorship of the full PR or the original BIP-360 changes.
+
 **BIP 445 — FROST signing protocol for BIP340 signatures**
 
 - [Review record](https://github.com/bitcoin/bips/pull/2070): submitted a formal `COMMENTED` review on January 19, 2026; the pull request was merged on December 7, 2026.
